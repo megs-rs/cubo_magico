@@ -29,7 +29,7 @@ public final class Cube {
         // Placeholder – real rotation logic will be added later.
         return this;
         // TODO: implement proper face rotations producing a new cube state.
-        return this; // placeholder
+
     }
 
     public String toJson() {
