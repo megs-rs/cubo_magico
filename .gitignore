@@ -17,3 +17,5 @@ goals/**
 # OS generated files
 .DS_Store
 Thumbs.db
+core/build/
+desktop/build/
