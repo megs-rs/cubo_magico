@@ -12,11 +12,13 @@ public final class Scrambler {
     public List<Move> generate(int length) {
         if (length <= 0) return List.of();
         List<Move> moves = new ArrayList<>();
+        Move[] all = Move.values();
+        int half = all.length / 2;
         for (int i = 0; i < length; i++) {
-            Move m = Move.values()[RNG.nextInt(Move.values().length / 2)]; // choose base move
+            Move m = all[RNG.nextInt(half)]; // choose base move
             if (RNG.nextBoolean()) {
-                // append inverse suffix based on enum name
-                moves.add(Move.valueOf(m.name() + "_INV"));
+                String invName = m.name().endsWith("_INV") ? m.name() : m.name() + "_INV";
+                moves.add(Move.valueOf(invName));
             } else {
                 moves.add(m);
             }

@@ -26,7 +26,8 @@ public final class Cube {
     }
 
     public Cube rotate(core.model.Move move) {
-        // Simplified rotation logic: returns the same instance for now.
+        // Placeholder – real rotation logic will be added later.
+        return this;
         // TODO: implement proper face rotations producing a new cube state.
         return this; // placeholder
     }

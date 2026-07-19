@@ -1,5 +1,7 @@
 # AGENTS MD
 
+*Todas as comunicações futuras devem ser em português (BR). O raciocínio interno permanece em inglês.*
+
 Este documento contém orientações resumidas para agentes OpenCode que trabalham no repositório do Simulador do Cubo Mágico. Apenas fatos que um agente perderia sem ajuda explícita são listados.
 
 ## Construção & Execução

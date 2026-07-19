@@ -1,6 +1,6 @@
 package core.model;
 
-enum Move {
+public enum Move {
     UP, UP_INV,
     DOWN, DOWN_INV,
     LEFT, LEFT_INV,
